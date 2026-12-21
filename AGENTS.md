@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Demo changes live in the client-side demo store and never write sample rows into a signed-in tenant's live data; this keeps demonstrations isolated.
+- AnyWear access belongs behind a server-side proxy; browser adapters receive session and stream state only, never provider credentials.

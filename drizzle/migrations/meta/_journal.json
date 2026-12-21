@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797863838997,
+      "tag": "0000_create_fittora_multitenant_foundation",
+      "breakpoints": true
+    }
+  ]
+}
